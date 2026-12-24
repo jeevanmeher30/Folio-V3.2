@@ -1,0 +1,16 @@
+export const blank = {
+  industry: "Hospital",
+  company: "",
+  tagline: "",
+  about: "",
+  address: "",
+  phone: "",
+  email: "",
+  services: [],
+  reviews: [],
+  projects: [],
+  gallery: [],
+  social: [],
+  clients: 0,
+  completed: 0,
+};
